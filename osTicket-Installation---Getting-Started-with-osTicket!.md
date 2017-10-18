@@ -1,3 +1,5 @@
+osTicket is a server-based web application, as such, it requires a web-server to run on. The scripting language it was written in requires the web-server to be able to run PHP code. 
+
 osTicket comes with its own web-based installer to help guide you through the installation process without the frustration. While the installer provides step by step guide during the installation process, it's important and helpful to have general knowledge about Web servers, PHP and MySQL.
 
 # Initial Setup

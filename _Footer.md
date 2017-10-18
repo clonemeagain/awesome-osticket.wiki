@@ -1,1 +1,1 @@
-[Get Help](http://osticket.com/forums)
+[Get Help](http://osticket.com/forums/)

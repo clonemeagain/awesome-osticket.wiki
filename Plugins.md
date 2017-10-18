@@ -1,4 +1,3 @@
-# Plugins
 Are tiny modules of code that extend osTicket without having to change it's sourcecode. Whether core or community in origin, osTicket plugins functionally work the same way. The core software let's plugins interact with certain parts of osTicket while it's running, to allow plugins to change storage systems, authentication mechanisms, and a bunch of other functions without impacting the speed.
 
 ## Find a plugin

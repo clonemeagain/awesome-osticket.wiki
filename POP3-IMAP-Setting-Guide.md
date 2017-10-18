@@ -5,12 +5,10 @@ If email piping is not a preferred option for you or if your hosting provider do
 -   Configure fetch frequency for each of the accounts - 5 minutes recommended
 -   Enable *Delete fetched message(s)* - if your mail server doesn't support auto-archiving on fetch
 
-\_\_TOC\_\_
 
-Schedule Polling
+# Schedule Polling
 ----------------
 
-------------------------------------------------------------------------
 
 **IMPORTANT**: Simply checking `Admin` `Panel` `=>` `Settings` `=>` `Email` `Settings` `=>` `Enable` `POP/IMAP` `email` `fetch` will not cause osTicket to automatically poll a mailbox for new messages. Account polling, unlike email piping, requires that a mail fetcher (script) be scheduled for repeated execution. Choose one of the methods below depending on your hosting environment.
 

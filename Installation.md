@@ -47,7 +47,7 @@ Once you have done the above, you can proceed with the next step
 
 Once osTicket has been installed you need to further configure it via admin panel before it is fully usable. Only staff with admin's privileges can access the admin panel. Please use the username and password created during the install process.
 
-[[Email Setup|Email Settings Guide]]
+[[Email Settings|Email-Config]]
 -----------
 
 Setting up your system to accept emails varies from system to system and your personal preference. osTicket allows you to route unlimited number of emails as incoming tickets. For detailed instruction please see [Email Settings Guide.](email_settings "wikilink")

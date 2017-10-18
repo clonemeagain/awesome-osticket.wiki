@@ -8,8 +8,7 @@
 * [[Email Piping Guide]]
 * [[Upgrade|Upgrade and Migration]]
 
-[[Administer osTicket]]
-* [[Admin Settings]]
+[[Administer osTicket|Admin Settings]]
 * [[Dealing with Spam|Banlist]]
 * [[Managing Agents]]
     * [[Agents]]
